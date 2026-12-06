@@ -44,7 +44,7 @@ Desarrollar habilidades en Google Sheets aplicadas a situaciones reales de negoc
 |---|---|
 | Análisis comercial Aurincy — Semana 3 | Proyecto de análisis con datos simulados mediante QUERY, ARRAYFORMULA, tablas dinámicas, filtros, segmentadores, estadísticas y visualización de resultados. |
 
-**Ver proyecto:** [Análisis comercial Aurincy — Google Sheets](#)
+**Ver proyecto:** [Análisis comercial Aurincy — Google Sheets](https://github.com/Ruth2002Casilla/mini-proyecto-aurincy-google-sheets)
 
 ## 🛠️ Herramienta
 
